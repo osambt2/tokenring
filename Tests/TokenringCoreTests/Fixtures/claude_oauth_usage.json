@@ -1,0 +1,1 @@
+{"five_hour":{"utilization":47.0,"resets_at":"2026-12-13T14:00:00.123+00:00"},"seven_day":{"utilization":30.975,"resets_at":"2026-12-18T09:00:00Z"},"seven_day_opus":{"utilization":12.5,"resets_at":null},"seven_day_sonnet":null,"extra_usage":{"is_enabled":false,"monthly_limit":null},"some_new_thing":{"foo":1}}
